@@ -1,0 +1,12 @@
+{
+  "name": "knip-unlisted-run-repro",
+  "private": true,
+  "scripts": {
+    "test:unit": "vitest",
+    "test:unit:ci": "npm run test:unit -- run --coverage.enabled"
+  },
+  "devDependencies": {
+    "knip": "5.83.1",
+    "vitest": "3.0.5"
+  }
+}
